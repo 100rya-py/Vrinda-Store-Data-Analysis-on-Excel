@@ -63,36 +63,8 @@ The dashboard is fully interactive and allows users to explore insights easily.
 * Adults are the most profitable age group
 * Certain product categories dominate overall revenue
 * Sales peak during specific months indicating seasonal demand
-
----
-
-## 🚀 How to Use
-
-1. Download the Excel file from this repository
-2. Open it using Microsoft Excel (2016 or later recommended)
-3. Use slicers to filter data by category, month, gender, etc.
-4. Explore insights directly from the dashboard
-
----
-
-## 📁 Repository Structure
-
-```
-📦 Vrinda-Store-Data-Analysis
- ┣ 📊 Vrinda Store Data Analysis.xlsx
- ┗ 📄 README.md
-```
-
 ---
 
 ## 📌 Conclusion
 
 This project demonstrates how **Excel can be effectively used as a powerful data analysis and visualization tool**. The dashboard enables quick understanding of business performance and supports strategic decision‑making.
-
----
-
-## 🤝 Connect
-
-If you found this project useful or have suggestions, feel free to connect or raise an issue.
-
-⭐ Don’t forget to star the repository if you liked it!
